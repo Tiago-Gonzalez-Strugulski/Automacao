@@ -1,0 +1,10 @@
+[Unit]
+Description=Servicos
+Wants=network-online.target
+After=network.target
+
+[Service]
+ExecStart=/bin/bash /usr/dimedbin/banco.sh
+#/bin/bash
+[Install]
+WantedBy=multi-user.target
